@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Home - Web Production Agency</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13c8ec",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#101f22",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "Noto Sans JP", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', 'Noto Sans JP', sans-serif;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(16, 31, 34, 0.4), rgba(16, 31, 34, 0.7));
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 transition-colors duration-300">
+<!-- Top Navigation -->
+<header class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-slate-200/50 dark:border-slate-800/50">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-9 bg-primary flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-background-dark font-bold">rocket_launch</span>
+</div>
+<h1 class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+                    MODERN<span class="text-primary">WEB</span>
+</h1>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-bold hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-sm font-bold hover:text-primary transition-colors" href="#">Works</a>
+<a class="text-sm font-bold hover:text-primary transition-colors" href="#">About</a>
+<a class="text-sm font-bold hover:text-primary transition-colors" href="#">News</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="bg-primary hover:bg-primary/90 text-background-dark font-bold py-2.5 px-6 rounded-lg text-sm transition-all shadow-lg shadow-primary/20">
+                    Contact Us
+                </button>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 hero-gradient z-10"></div>
+<img alt="Modern architectural office building" class="w-full h-full object-cover" data-alt="Wide shot of a modern minimalist office interior with glass walls" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEndwY7vbvywlzUqWRJ2R5ZVVxOYhc_vnPQYcIEzHhwNs2vBhvCfMV_T4GhqAZ88aUlX4QBiduH8lZfRE7U3dlTFHHNyU_EqFbiOZ9nqUhMzNNlwenzXHeMkRLYftevCehHAwTwbpDcwTeVyyB0lHAlkhydW3ARbyBp1z4QoRYU6-ap90CMY3z7Xk-6DzQ_lU77M4AHOJMVUlO5FcMe8fmCHJdnJIfq39HV3Ba2x5dQXccS0Img70G8B-wEZ7W4LeeeXXrF27IB4M"/>
+</div>
+<div class="relative z-20 max-w-5xl px-6 text-center">
+<span class="inline-block px-4 py-1.5 rounded-full bg-primary/20 border border-primary/30 text-primary text-xs font-bold tracking-widest uppercase mb-6">
+                Web Production Agency
+            </span>
+<h2 class="text-5xl md:text-7xl font-black text-white leading-[1.1] mb-8 tracking-tight">
+                戦略と技術で、<br/>
+<span class="text-primary">デジタルの未来</span>をデザインする。
+            </h2>
+<p class="text-lg md:text-xl text-slate-200 max-w-2xl mx-auto mb-10 leading-relaxed font-medium">
+                We combine strategy, creativity, and technology to deliver high-performance web experiences powered by Kuroco CMS.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary text-background-dark font-extrabold px-10 py-4 rounded-lg text-lg hover:scale-105 transition-transform">
+                    View Projects
+                </button>
+<button class="bg-white/10 backdrop-blur-md text-white border border-white/20 font-bold px-10 py-4 rounded-lg text-lg hover:bg-white/20 transition-all">
+                    Our Services
+                </button>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 animate-bounce">
+<span class="material-symbols-outlined text-white text-3xl">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-24 px-6 bg-white dark:bg-background-dark">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div class="max-w-2xl">
+<h3 class="text-primary font-bold tracking-[0.2em] uppercase mb-4 text-sm">Services</h3>
+<h2 class="text-4xl md:text-5xl font-black text-slate-900 dark:text-white leading-tight">
+                        ビジネスの成長を加速させる<br/>多角的なアプローチ
+                    </h2>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-lg max-w-md">
+                    戦略の立案から、最新のテクノロジーを用いた実装、そして運用まで、ワンストップでサポートします。
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Strategy Card -->
+<div class="group p-10 rounded-xl bg-background-light dark:bg-slate-900 border border-slate-200/50 dark:border-slate-800 hover:border-primary/50 transition-all duration-300">
+<div class="size-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl group-hover:text-background-dark transition-colors">lightbulb</span>
+</div>
+<h4 class="text-2xl font-bold mb-4">Strategy</h4>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        市場分析に基づいたビジネスゴールへのロードマップを策定。持続可能な成長のためのデジタル戦略を提供します。
+                    </p>
+<ul class="mt-6 space-y-3 text-sm font-bold text-slate-500">
+<li class="flex items-center gap-2"><span class="size-1.5 bg-primary rounded-full"></span> Market Analysis</li>
+<li class="flex items-center gap-2"><span class="size-1.5 bg-primary rounded-full"></span> Business Consulting</li>
+<li class="flex items-center gap-2"><span class="size-1.5 bg-primary rounded-full"></span> Brand Identity</li>
+</ul>
+</div>
+<!-- Creative Card -->
+<div class="group p-10 rounded-xl bg-background-light dark:bg-slate-900 border border-slate-200/50 dark:border-slate-800 hover:border-primary/50 transition-all duration-300">
+<div class="size-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl group-hover:text-background-dark transition-colors">palette</span>
+</div>
+<h4 class="text-2xl font-bold mb-4">Creative</h4>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        ユーザー体験を中心に据えたデザインで、ブランドの本質を形にします。感性と論理を融合させたUI/UX。
+                    </p>
+<ul class="mt-6 space-y-3 text-sm font-bold text-slate-500">
+<li class="flex items-center gap-2"><span class="size-1.5 bg-primary rounded-full"></span> UI/UX Design</li>
+<li class="flex items-center gap-2"><span class="size-1.5 bg-primary rounded-full"></span> Art Direction</li>
+<li class="flex items-center gap-2"><span class="size-1.5 bg-primary rounded-full"></span> Content Production</li>
+</ul>
+</div>
+<!-- Technology Card -->
+<div class="group p-10 rounded-xl bg-background-light dark:bg-slate-900 border border-slate-200/50 dark:border-slate-800 hover:border-primary/50 transition-all duration-300">
+<div class="size-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl group-hover:text-background-dark transition-colors">code</span>
+</div>
+<h4 class="text-2xl font-bold mb-4">Technology</h4>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Kuroco CMSをはじめとするヘッドレスCMSの実装。高度なシステム開発で、堅牢かつ柔軟な環境を構築。
+                    </p>
+<ul class="mt-6 space-y-3 text-sm font-bold text-slate-500">
+<li class="flex items-center gap-2"><span class="size-1.5 bg-primary rounded-full"></span> Kuroco Integration</li>
+<li class="flex items-center gap-2"><span class="size-1.5 bg-primary rounded-full"></span> System Development</li>
+<li class="flex items-center gap-2"><span class="size-1.5 bg-primary rounded-full"></span> Headless CMS</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Works Section -->
+<section class="py-24 px-6 bg-background-light dark:bg-slate-950">
+<div class="max-w-7xl mx-auto">
+<div class="flex items-center justify-between mb-16">
+<div>
+<h3 class="text-primary font-bold tracking-[0.2em] uppercase mb-4 text-sm">Selected Works</h3>
+<h2 class="text-4xl font-black">プロジェクト事例</h2>
+</div>
+<a class="hidden md:flex items-center gap-2 font-bold text-sm hover:text-primary transition-colors" href="#">
+                    View All Case Studies <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Work 1 -->
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-slate-900 shadow-sm">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Business Analytics dashboard" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Modern web dashboard interface showing business analytics and charts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEARnhBJH5WrQDTO6mjGRJTHxnMnCyRK6B8xYQr3UATwnaRvnQCT93Bz8nRuPMlWAnDdNMDkhqVnpxangaTqwXu8c91WAaw2M4A1SNMLzjfp_oitVOYgA8Wi_o1DdlU2xeyO7lLLDAnWgY2ktyUoL9ga3KELP7Iv4dyePpeVsQTQa9LUi9QIteGUNBV8L-_-qNX-FBqq5L2928EsRrv2zk-BYYNICceXpjC86eoNfDQXHVKdEQY84ORLmod1JeF3S0kAWZw5VgCCY"/>
+</div>
+<div class="p-6">
+<div class="flex gap-2 mb-3">
+<span class="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-500">Corporate</span>
+<span class="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-primary/10 text-primary">Strategy</span>
+</div>
+<h4 class="text-lg font-bold group-hover:text-primary transition-colors">グローバル金融企業のコーポレートサイト刷新</h4>
+<p class="text-sm text-slate-500 mt-2">Kuroco CMSを利用した多言語対応と基幹システム連携</p>
+</div>
+</div>
+<!-- Work 2 -->
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-slate-900 shadow-sm">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Luxury lifestyle branding" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Minimalist luxury product photography of high-end accessories" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8YeBBdq9iTt4Aig4PVIo7elYU5aPbkZ7xmnXFgkyo-2H-PR-h5scOuaE8qeefCb07NyP2uxUAtv8VsLCw2KNOT2ubx3M8pBOYUoRY_SKHRujiwKndB74_swBZKf19f22Cn4Kzp6bS4SPFv1kez0oa2kJnQ-ifQtgr1w9MOPszdT8xaOhE6ZPnhmn-vkawyj_V3CIVTHJ5am91NpttIc2O6-m5oodttGCB8w5cnsc0L2nsPq55XOdrNshzMl2FuD3cVz7iIWzmz9A"/>
+</div>
+<div class="p-6">
+<div class="flex gap-2 mb-3">
+<span class="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-500">E-Commerce</span>
+<span class="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-primary/10 text-primary">Creative</span>
+</div>
+<h4 class="text-lg font-bold group-hover:text-primary transition-colors">次世代ライフスタイルブランドのEC構築</h4>
+<p class="text-sm text-slate-500 mt-2">ヘッドレスコマースによる独自のUX/UIデザイン</p>
+</div>
+</div>
+<!-- Work 3 -->
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-slate-900 shadow-sm">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Collaborative workspace" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="People working together on digital screens in a modern tech office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAf8askqUTZMGFkVqd29MvGxIYRbFpe0Sw3xorjVkS7s3gGNEzVrlm1IUTh3GoqoA6Rw2DyczP9AYezR-TxP3oaHchFVn4CCj8U4SNegBT7cz0_g9xhOdzUKQKP0uE3yfj1c8_7wtoK61O4Yhdfc3x4t1swak47aPgcJj-777ZKxN-Ezi-YZtnvPvxUBofDmxBg-urQg96abO-OWyh7KtCcPA9yrbT8TKwMNoIJVw0Yfxi3sIsVBPGW8S8dUp3ZqqDdyhFqRXje57Q"/>
+</div>
+<div class="p-6">
+<div class="flex gap-2 mb-3">
+<span class="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-500">System</span>
+<span class="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-primary/10 text-primary">Technology</span>
+</div>
+<h4 class="text-lg font-bold group-hover:text-primary transition-colors">社内情報共有プラットフォームの開発</h4>
+<p class="text-sm text-slate-500 mt-2">リアルタイムなデータ同期を実現するWebアプリケーション</p>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center md:hidden">
+<button class="w-full border border-slate-300 dark:border-slate-700 font-bold py-4 rounded-lg flex items-center justify-center gap-2">
+                    View All Case Studies <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- News Section (Kuroco CMS Simulated) -->
+<section class="py-24 px-6 bg-white dark:bg-background-dark">
+<div class="max-w-4xl mx-auto">
+<div class="text-center mb-16">
+<h3 class="text-primary font-bold tracking-[0.2em] uppercase mb-4 text-sm">News</h3>
+<h2 class="text-3xl font-black">最新情報</h2>
+</div>
+<div class="divide-y divide-slate-100 dark:divide-slate-800">
+<!-- News Item 1 -->
+<a class="group py-8 flex flex-col md:flex-row md:items-center gap-4 md:gap-10 hover:bg-slate-50 dark:hover:bg-slate-900/50 px-4 -mx-4 rounded-lg transition-colors" href="#">
+<span class="text-slate-400 font-bold text-sm tabular-nums">2023.10.24</span>
+<span class="w-fit px-3 py-1 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">Press Release</span>
+<h4 class="text-lg font-bold flex-1 group-hover:text-primary transition-colors">Kuroco CMSの公式パートナーとして認定されました</h4>
+<span class="material-symbols-outlined text-slate-300 group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+<!-- News Item 2 -->
+<a class="group py-8 flex flex-col md:flex-row md:items-center gap-4 md:gap-10 hover:bg-slate-50 dark:hover:bg-slate-900/50 px-4 -mx-4 rounded-lg transition-colors" href="#">
+<span class="text-slate-400 font-bold text-sm tabular-nums">2023.10.12</span>
+<span class="w-fit px-3 py-1 rounded bg-slate-100 dark:bg-slate-800 text-slate-500 text-[10px] font-bold uppercase tracking-wider">Information</span>
+<h4 class="text-lg font-bold flex-1 group-hover:text-primary transition-colors">新プロジェクト「Lifestyle Brand EC」の制作実績を公開しました</h4>
+<span class="material-symbols-outlined text-slate-300 group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+<!-- News Item 3 -->
+<a class="group py-8 flex flex-col md:flex-row md:items-center gap-4 md:gap-10 hover:bg-slate-50 dark:hover:bg-slate-900/50 px-4 -mx-4 rounded-lg transition-colors" href="#">
+<span class="text-slate-400 font-bold text-sm tabular-nums">2023.09.28</span>
+<span class="w-fit px-3 py-1 rounded bg-slate-100 dark:bg-slate-800 text-slate-500 text-[10px] font-bold uppercase tracking-wider">Event</span>
+<h4 class="text-lg font-bold flex-1 group-hover:text-primary transition-colors">テックカンファレンス「Web Design 2024」での登壇が決定</h4>
+<span class="material-symbols-outlined text-slate-300 group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+<div class="mt-12 text-center">
+<button class="text-sm font-bold border-b-2 border-primary pb-1 hover:text-primary transition-colors">
+                    View More News
+                </button>
+</div>
+</div>
+</section>
+<!-- Contact CTA Section -->
+<section class="py-24 px-6 relative overflow-hidden">
+<div class="absolute inset-0 bg-background-dark -z-10">
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, #13c8ec 1px, transparent 0); background-size: 40px 40px;"></div>
+</div>
+<div class="max-w-5xl mx-auto text-center">
+<h2 class="text-4xl md:text-5xl font-black text-white mb-8">
+                あなたのビジネスの可能性を、<br/>
+                デジタルの力で最大化しませんか？
+            </h2>
+<p class="text-slate-400 text-lg mb-12 max-w-2xl mx-auto">
+                プロジェクトのご相談、お見積りのご依頼など、お気軽にお問い合わせください。専門のコンサルタントがヒアリングさせていただきます。
+            </p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+<button class="group w-full sm:w-auto bg-primary text-background-dark font-black px-12 py-5 rounded-xl text-xl hover:shadow-[0_0_30px_-5px_#13c8ec] transition-all flex items-center justify-center gap-3">
+                    Contact Us
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">send</span>
+</button>
+<div class="text-white text-left">
+<p class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-1">Call Us Directly</p>
+<p class="text-2xl font-black">03-1234-5678</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-background-light dark:bg-slate-950 pt-20 pb-10 border-t border-slate-200 dark:border-slate-900">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+<div class="md:col-span-1">
+<div class="flex items-center gap-3 mb-6">
+<div class="size-8 bg-primary flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-background-dark text-lg font-bold">rocket_launch</span>
+</div>
+<h1 class="text-lg font-extrabold tracking-tight">MODERN<span class="text-primary">WEB</span></h1>
+</div>
+<p class="text-sm text-slate-500 leading-relaxed mb-6">
+                        戦略・クリエイティブ・テクノロジーを軸に、企業のデジタル変革を支援するウェブプロダクション。
+                    </p>
+<div class="flex gap-4">
+<a class="size-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-xl">language</span>
+</a>
+<a class="size-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-xl">share</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="font-bold text-sm mb-6 uppercase tracking-widest text-slate-400">Navigation</h5>
+<ul class="space-y-4 text-sm font-bold">
+<li><a class="hover:text-primary transition-colors" href="#">Services</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Works</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">About Agency</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">News Feed</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-sm mb-6 uppercase tracking-widest text-slate-400">Information</h5>
+<ul class="space-y-4 text-sm font-bold">
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Recruit</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Company Profile</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-sm mb-6 uppercase tracking-widest text-slate-400">Location</h5>
+<p class="text-sm text-slate-500 leading-relaxed font-bold">
+                        〒150-0000<br/>
+                        東京都渋谷区某所 1-2-3<br/>
+                        Digital Square Building 8F
+                    </p>
+<div class="mt-4 flex items-center gap-2 text-primary text-sm font-bold">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<a class="hover:underline" href="#">View on Map</a>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row items-center justify-between pt-10 border-t border-slate-200 dark:border-slate-900 gap-4">
+<p class="text-xs text-slate-500 font-bold">
+                    © 2023 MODERN WEB PRODUCTION AGENCY. All rights reserved.
+                </p>
+<div class="flex gap-8">
+<span class="text-[10px] font-black tracking-widest uppercase text-slate-400 flex items-center gap-2">
+                        Powered by <span class="text-slate-800 dark:text-white">Kuroco</span>
+</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

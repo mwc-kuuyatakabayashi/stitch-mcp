@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #13c8ec;
+  --color-background-light: #f6f8f8;
+  --color-background-dark: #101f22;
+  --font-sans: var(--font-display), "Plus Jakarta Sans", sans-serif;
+}
+
+:root {
+  --background: var(--color-background-light);
+  --foreground: #0f172a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: var(--color-background-dark);
+    --foreground: #f1f5f9;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-display);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+}
+
+.dark .glass-nav {
+  background: rgba(16, 31, 34, 0.8);
+}
+
+.hero-gradient {
+  background: linear-gradient(rgba(16, 31, 34, 0.4), rgba(16, 31, 34, 0.7));
+}
+
+.masonry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}

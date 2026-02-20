@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us - Web Production Co.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13c8ec",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#101f22",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Plus Jakarta Sans", sans-serif;
+        }
+        .semantic-table {
+            width: 100%;
+            border-collapse: collapse;
+            border-top: 3px solid #13c8ec;
+        }
+        .semantic-table th {
+            background-color: #f9fafb;
+            text-align: left;
+            padding: 1rem;
+            width: 30%;
+            border-bottom: 1px solid #e5e7eb;
+            color: #374151;
+            font-weight: 600;
+        }
+        .semantic-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #e5e7eb;
+            color: #4b5563;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="text-primary">
+<svg class="size-8" fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z"></path>
+</svg>
+</div>
+<h1 class="text-xl font-extrabold tracking-tight">Web Production Co.</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#philosophy">Philosophy</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#ceo">CEO Message</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#overview">Overview</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#access">Access</a>
+<button class="bg-primary text-background-dark px-5 py-2.5 rounded-lg font-bold text-sm tracking-wide hover:opacity-90 transition-all">
+                    Get a Quote
+                </button>
+</nav>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[60vh] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background-dark/80 to-background-dark/40 z-10"></div>
+<img alt="Corporate Office" class="w-full h-full object-cover" data-alt="Modern minimalist office interior with natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNiClRp6ATFWQQeHhSISH3wXqOGDWZyaIYkDeS22CYa83eOobRhko8UG0xsDId4OIk8LW-G9yabYoSuse50IJlIV7uMTcBWIgxAf78eAwccKM0i2gEwI6SZh-cNdWU2vKToHy7obQYK-apWViIqWQYIQcrQu8bGf71gUFOSWHS9xAJYSc6uDIvt0gdR0ybygnnY-cnilDj9b0FW-aznqMBsqraxzUXpLq7RZYq2hOgxlMldZJGcMTxVBDXvTT90fL7e6NKYRYQht0"/>
+</div>
+<div class="relative z-20 text-center px-6 max-w-4xl">
+<span class="inline-block px-4 py-1.5 mb-6 bg-primary/20 text-primary border border-primary/30 rounded-full text-xs font-bold uppercase tracking-widest">About Us</span>
+<h1 class="text-5xl md:text-7xl font-black text-white leading-tight mb-6">
+                    Shaping the <span class="text-primary">Digital</span> Future
+                </h1>
+<p class="text-lg md:text-xl text-slate-200 font-medium max-w-2xl mx-auto">
+                    We combine world-class design with Kuroco CMS technology to deliver exceptional digital experiences that drive growth.
+                </p>
+</div>
+</section>
+<!-- Philosophy / Vision Section -->
+<section class="py-24 px-6 max-w-7xl mx-auto" id="philosophy">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-4xl font-extrabold mb-8 relative">
+                        Our Philosophy
+                        <div class="absolute -bottom-3 left-0 w-16 h-1.5 bg-primary rounded-full"></div>
+</h2>
+<p class="text-lg text-slate-600 dark:text-slate-400 mb-8 leading-relaxed">
+                        At Web Production Co., we believe that the harmony of Creativity x Technology is the key to solving complex business challenges. Our mission is to empower brands with modern, scalable, and user-centric web solutions.
+                    </p>
+<div class="space-y-6">
+<div class="flex gap-4 items-start">
+<div class="bg-primary/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">lightbulb</span>
+</div>
+<div>
+<h3 class="text-xl font-bold mb-1">Innovation First</h3>
+<p class="text-slate-500">Pushing the boundaries of what's possible with headless CMS and API-first architectures.</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="bg-primary/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<div>
+<h3 class="text-xl font-bold mb-1">Uncompromising Quality</h3>
+<p class="text-slate-500">Every line of code and every pixel is crafted with precision and long-term stability in mind.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 p-8 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-800">
+<div class="space-y-12">
+<div>
+<span class="text-primary font-bold text-sm tracking-widest uppercase">Vision</span>
+<h4 class="text-3xl font-black mt-2 leading-tight">To be the global benchmark for technical excellence in web production.</h4>
+</div>
+<div class="h-px bg-slate-100 dark:bg-slate-800"></div>
+<div>
+<span class="text-primary font-bold text-sm tracking-widest uppercase">Mission</span>
+<h4 class="text-3xl font-black mt-2 leading-tight">Empowering digital transformation through innovative CMS solutions.</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CEO Message Section -->
+<section class="bg-slate-900 py-24 px-6 text-white overflow-hidden relative" id="ceo">
+<div class="max-w-7xl mx-auto relative z-10 flex flex-col md:flex-row gap-16 items-center">
+<div class="w-full md:w-1/3">
+<div class="relative group">
+<div class="absolute inset-0 bg-primary/20 -rotate-3 rounded-2xl transition-transform group-hover:rotate-0"></div>
+<img alt="CEO Portrait" class="relative rounded-2xl w-full aspect-[4/5] object-cover shadow-2xl" data-alt="Professional portrait of a male CEO in a modern suit" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCR0GvOwq6uNQ1zKOZbcqv2HYdy9S3wCqWACEYRt5WK1dlHl2lrAx4wBplV-Mswt797ErNi8mp8h_n43gRMpVgxpk2mXARuQwdLr8vXgbgXmIJuu4PPS84JG_BC6BkjKpnsgziwwWXPvsivl1XKSetmBK1sB6zM-dKCnysudQwHol4o3IFJa65IluyfmsqPQbMAuVmy0-PxKXqPhM10imH_dUseXBCfxbDLG6UeRFigKPm4Wwtju61j3YrX9QaYj41oZ27O8_ai8Y"/>
+</div>
+</div>
+<div class="w-full md:w-2/3">
+<h2 class="text-primary font-bold tracking-widest uppercase mb-4">Message from CEO</h2>
+<h3 class="text-4xl font-extrabold mb-8">Building a bridge between business goals and technical reality.</h3>
+<div class="space-y-6 text-slate-300 text-lg leading-relaxed">
+<p>
+                            Since our establishment, we have seen the digital landscape transform countless times. However, our commitment to quality has remained constant. We don't just build websites; we build platforms that serve as the foundation for our clients' future growth.
+                        </p>
+<p>
+                            By leveraging cutting-edge technologies like Kuroco CMS, we provide our clients with the flexibility and speed they need to stay competitive in an ever-changing market. We are more than a vendor; we are your strategic digital partner.
+                        </p>
+</div>
+<div class="mt-12">
+<p class="text-2xl font-bold text-white mb-1">Alex Sterling</p>
+<p class="text-primary font-medium">Representative Director &amp; CEO</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Company Overview Section -->
+<section class="py-24 px-6 max-w-5xl mx-auto" id="overview">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-extrabold mb-4">Company Overview</h2>
+<p class="text-slate-500">Formal corporate information and registration details.</p>
+</div>
+<div class="overflow-hidden rounded-xl shadow-sm border border-slate-200 dark:border-slate-800">
+<table class="semantic-table">
+<tbody>
+<tr>
+<th>Corporate Name</th>
+<td>Web Production Co., Ltd.</td>
+</tr>
+<tr>
+<th>Established</th>
+<td>October 12, 2015</td>
+</tr>
+<tr>
+<th>Capital</th>
+<td>50,000,000 JPY</td>
+</tr>
+<tr>
+<th>Representative</th>
+<td>Alex Sterling, CEO</td>
+</tr>
+<tr>
+<th>Headquarters</th>
+<td>Shibuya Scramble Square, 2-24-12 Shibuya, Tokyo 150-0002, Japan</td>
+</tr>
+<tr>
+<th>Employees</th>
+<td>42 (as of April 2024)</td>
+</tr>
+<tr>
+<th>Main Services</th>
+<td>
+<ul class="list-disc list-inside space-y-1">
+<li>Enterprise Web Development</li>
+<li>Kuroco CMS Implementation</li>
+<li>UI/UX Design Strategy</li>
+<li>Digital Transformation Consulting</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Access Section -->
+<section class="py-24 px-6 bg-white dark:bg-background-dark/50" id="access">
+<div class="max-w-7xl mx-auto">
+<div class="grid md:grid-cols-2 gap-12">
+<div>
+<h2 class="text-4xl font-extrabold mb-8">Access</h2>
+<div class="space-y-8">
+<div class="flex gap-4">
+<div class="text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-1">Headquarters</h4>
+<p class="text-slate-600 dark:text-slate-400">Shibuya Scramble Square 38F<br/>2-24-12 Shibuya, Tokyo</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="text-primary">
+<span class="material-symbols-outlined">train</span>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-1">By Train</h4>
+<p class="text-slate-600 dark:text-slate-400">Directly connected to Shibuya Station (JR, Tokyo Metro, Tokyu Lines).</p>
+</div>
+</div>
+<button class="mt-4 flex items-center gap-2 bg-slate-900 text-white px-6 py-3 rounded-lg font-bold hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-sm">directions</span>
+                                Get Directions
+                            </button>
+</div>
+</div>
+<div class="rounded-2xl overflow-hidden h-[400px] shadow-lg border border-slate-200 dark:border-slate-800">
+<div class="w-full h-full bg-slate-100 flex items-center justify-center relative">
+<!-- Placeholder for Google Map -->
+<img alt="Map location" class="w-full h-full object-cover grayscale opacity-50" data-alt="Abstract aerial map view of a city center" data-location="Shibuya, Tokyo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATi7oUymU_gzBz_b9qFwU3xb640_UKpikRG_v12WNbiHwxJFxjCq7wlUw_Qd1JMW-Uu3aYa8Fe_HEKOud43GsbbwrciNCsO9s6gZj85orkNcB2WlGmtHPWV_QEEILEUn2L9DK80W1V8C1re2TEvr_ZAOAeWjxp1VYZtAxCoQ9CMuDSyeQ8V8bS8qFXIeBpNec-bO690RTy1_3VFImNiyLdeXdjtPc2h7IzFxSbkh2-03q6QVyyfriKHtXC-SXhqkFTBtsJ65bf5O0"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-white dark:bg-slate-900 p-4 rounded-xl shadow-2xl flex items-center gap-3">
+<div class="bg-primary size-4 rounded-full animate-pulse"></div>
+<p class="font-bold">Our Headquarters</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-12 px-6">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3 opacity-60">
+<div class="text-slate-900 dark:text-white">
+<svg class="size-6" fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z"></path>
+</svg>
+</div>
+<h2 class="text-sm font-bold uppercase tracking-widest">Web Production Co.</h2>
+</div>
+<div class="flex gap-8 text-sm text-slate-500 font-medium">
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Terms of Service</a>
+<a class="hover:text-primary" href="#">Cookie Settings</a>
+</div>
+<p class="text-slate-400 text-sm">© 2024 Web Production Co., Ltd. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Works - Portfolio Gallery | Web Production Agency</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13c8ec",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#101f22",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Plus Jakarta Sans", sans-serif;
+        }
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 1.5rem;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-10">
+<a class="flex items-center gap-2 group" href="#">
+<div class="bg-primary p-1.5 rounded-lg text-background-dark">
+<span class="material-symbols-outlined block text-2xl font-bold">wb_sunny</span>
+</div>
+<span class="text-xl font-800 tracking-tight text-slate-900 dark:text-white">CORE<span class="text-primary">WEB</span></span>
+</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-semibold text-primary" href="#">Works</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Process</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xl">search</span>
+<input class="pl-10 pr-4 py-2 bg-slate-100 dark:bg-slate-800 border-none rounded-lg text-sm w-48 focus:ring-2 focus:ring-primary focus:w-64 transition-all outline-none" placeholder="Search projects..." type="text"/>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-background-dark px-6 py-2.5 rounded-lg text-sm font-bold transition-all shadow-lg shadow-primary/20">
+                    Inquiry
+                </button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-12">
+<!-- Hero Section -->
+<div class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="max-w-2xl">
+<h1 class="text-5xl font-800 tracking-tight mb-4">Selected <span class="text-primary">Works</span></h1>
+<p class="text-slate-500 dark:text-slate-400 text-lg leading-relaxed">
+                        A curated showcase of our latest digital transformations, high-performance web solutions, and strategic branding projects powered by Kuroco CMS.
+                    </p>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-sm font-medium text-slate-400 uppercase tracking-widest">Powered by</span>
+<div class="h-8 w-24 bg-slate-200 dark:bg-slate-800 rounded flex items-center justify-center text-[10px] font-bold text-slate-500">KUROCO CMS</div>
+</div>
+</div>
+</div>
+<!-- Filter Menu (Semantic UI Inspired) -->
+<div class="flex flex-wrap items-center gap-2 mb-10 border-b border-slate-200 dark:border-slate-800 pb-4">
+<button class="px-5 py-2.5 rounded-full bg-primary text-background-dark font-bold text-sm">All Projects</button>
+<button class="px-5 py-2.5 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors font-semibold text-sm text-slate-600 dark:text-slate-300">Corporate Site</button>
+<button class="px-5 py-2.5 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors font-semibold text-sm text-slate-600 dark:text-slate-300">E-commerce</button>
+<button class="px-5 py-2.5 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors font-semibold text-sm text-slate-600 dark:text-slate-300">Branding</button>
+<button class="px-5 py-2.5 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors font-semibold text-sm text-slate-600 dark:text-slate-300">System Development</button>
+<button class="px-5 py-2.5 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors font-semibold text-sm text-slate-600 dark:text-slate-300">UI/UX Design</button>
+</div>
+<!-- Project Grid -->
+<div class="masonry-grid">
+<!-- Project Card 1 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:shadow-2xl hover:shadow-primary/5 transition-all duration-300 hover:-translate-y-1">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Modern tech corporate website dashboard preview" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVCPwNEDFiAzwEp06PYLoEDf6lFdCnVeEqZNnnmaFe0iS5uHAzvzGwfDuzkaS7eFZwy_BrnR-CVsIXYdR4VuuXEgoAAxwnhI3VxnLdzmnFkKYcAKnAg1rIgdch475cLK0wOUayOzeflWvNMwBPs6zMnXvqsAdX0X4vK_gHv0sqEGLNJwWnmYYEMnKKSnUkY9T6FQ5eFga0YmoR5CD7llYp3cKQzLclg70Z35e7uik_amvcgbz6REWTuf1BvWO1KA9TMox70DQBrKg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-white text-sm font-bold flex items-center gap-2">View Case Study <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-3">
+<span class="px-2.5 py-1 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">Corporate Site</span>
+<span class="text-slate-400 text-[10px] font-bold uppercase tracking-wider">2024</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Global Tech Corp Portal</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-4">
+                        A full-scale digital transformation for a Fortune 500 company, focusing on accessibility and global scalability.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="text-[11px] font-medium text-slate-400">#KurocoCMS</span>
+<span class="text-[11px] font-medium text-slate-400">#TailwindCSS</span>
+<span class="text-[11px] font-medium text-slate-400">#AWS</span>
+</div>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:shadow-2xl hover:shadow-primary/5 transition-all duration-300 hover:-translate-y-1">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Minimalist e-commerce shop interface for sustainable products" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDogNySxgKrbAcXA-yMYCZ9SWtgo9LkP8eVWvLGPQVjEmthYO1b5JsD4b8XN3GuFEMi8ZtS8ZWKeqX2EXYP71Rr9H1Ov4wSzka1_d0AXdKudXAYmtWSWLOlQOxzXs3cKVAzoHExY8BdwSggtyS7VhPzo-cD6loRQM0PXjP3u2cg9vlJGAl1q7ytLeVXuG2AORsh5mRTgvE6rxSPmbx3uy35okwmB1cwYCRldCE6wyibaFhZYJBE8hERdcHL1DDxuE0gqYtwZRLDLgk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-white text-sm font-bold flex items-center gap-2">View Case Study <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-3">
+<span class="px-2.5 py-1 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">E-commerce</span>
+<span class="text-slate-400 text-[10px] font-bold uppercase tracking-wider">2023</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Eco-Friendly Essentials</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-4">
+                        High-converting Shopify integration with a custom Kuroco-driven backend for inventory management.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="text-[11px] font-medium text-slate-400">#ShopifyPlus</span>
+<span class="text-[11px] font-medium text-slate-400">#UXDesign</span>
+</div>
+</div>
+</div>
+<!-- Project Card 3 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:shadow-2xl hover:shadow-primary/5 transition-all duration-300 hover:-translate-y-1">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Complex data visualization dashboard for financial firm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABpu6-_L6JneM3rVx6Ygofd3fyfhQJkZnsy1i9gf8JBHeSOkNGcOiXvsOzI6jRfpYN1lKg6cEyDGiP5BK5Up-nrfrJ41TFEpN9dNKKBoE62jDgYX_9r5dDRgWtCRRms8mcnVOWSSsXOg_S8gsn06eSntX24VJfO9Hvnk4td1bUvtPTUu1KWmt2UJtqhmuIiVJknFCDfJMppuHlC_JaBMbRoZCjwQbKYwWKCsdWWJZ3GAxHGfn7eDcBVzAqSmwkIaQ36nVc9FiX9lM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-white text-sm font-bold flex items-center gap-2">View Case Study <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-3">
+<span class="px-2.5 py-1 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">System Development</span>
+<span class="text-slate-400 text-[10px] font-bold uppercase tracking-wider">2024</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Vertex Analytics Tool</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-4">
+                        A proprietary real-time data processing system developed for a leading financial institution.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="text-[11px] font-medium text-slate-400">#React</span>
+<span class="text-[11px] font-medium text-slate-400">#DataVis</span>
+</div>
+</div>
+</div>
+<!-- Project Card 4 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:shadow-2xl hover:shadow-primary/5 transition-all duration-300 hover:-translate-y-1">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Modern architecture firm portfolio website with clean grid" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUqu5E0oQxJ9jJwSUVZLWHGQQ2sfrL55oSySrn3LOjQP84nfEWih6bME-Grdw1fniawzo1AKDBcn8G-MDk7Z1BAHmw8U55R2I0dCwJHqwkXr1-ujMI96ltFRd-IpSZxZsMCdwtkl9J8YxY8pZulTFey6Ca_gs6w6hKwEqybkfiszcok-WE0qPZkbd3KG9wVK0IU4V5JktNbnCob_ulXCpCw5PMZQAnW2jrKB8K4SKQOGR9hL2Vm2UzIQxVulUn8WK3EbmPjoitkcs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-white text-sm font-bold flex items-center gap-2">View Case Study <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-3">
+<span class="px-2.5 py-1 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">Corporate Site</span>
+<span class="text-slate-400 text-[10px] font-bold uppercase tracking-wider">2023</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Aura Architects</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-4">
+                        Minimalist, image-heavy portfolio site with seamless page transitions and high-performance loading.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="text-[11px] font-medium text-slate-400">#GSAP</span>
+<span class="text-[11px] font-medium text-slate-400">#HeadlessCMS</span>
+</div>
+</div>
+</div>
+<!-- Project Card 5 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:shadow-2xl hover:shadow-primary/5 transition-all duration-300 hover:-translate-y-1">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Full brand identity collateral and stationery for fashion brand" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2n2Puw5sD3hWi4Wa5GF0RGKWSq-nZR1GaCS4pVCegJTuknVrCmOpWiykk8uK0NeJczm-33rTF6zwOKbfXy4ffuu6_XrUhP16RZM5mcCkcllEKOPzjM10mFwzYxHjcjXwGUlgssC39E-4GrojPfaU0nuhsaHe-4yT7Mds1WtpXG4xLiVNhy7QCkn-DbbAdRUDznAy0EzGMtAUj6IQy5Fjib1nQH4Q7sc_-ivgr1ZDQmofgATCM25S56pal5r1W2QLBQqhhF74zztk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-white text-sm font-bold flex items-center gap-2">View Case Study <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-3">
+<span class="px-2.5 py-1 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">Branding</span>
+<span class="text-slate-400 text-[10px] font-bold uppercase tracking-wider">2024</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Urban Streetwear Identity</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-4">
+                        Comprehensive brand strategy, visual identity, and e-commerce roadmap for an emerging fashion label.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="text-[11px] font-medium text-slate-400">#BrandStrategy</span>
+<span class="text-[11px] font-medium text-slate-400">#LogoDesign</span>
+</div>
+</div>
+</div>
+<!-- Project Card 6 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:shadow-2xl hover:shadow-primary/5 transition-all duration-300 hover:-translate-y-1">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Wellness mobile app high-fidelity UI screens" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5AQKIIm7ZvBTcJNXkLZOapgDfj8lWpKZn25LwnlHzyQmTog_-GLAtmc_DGjGqEZ8EuCSN2VksTgXVIUT9N3rOt8Ob76_piecKC_Iq9FnohNjunUTeDkmYxqjwVRYFiGf65VmGPkjrB1D587SpxLjMkDWs5QroZe1jYbRq2uFHi3LS2WUmMe1_nJZvmkOdiBgAV-XpAOB0pwBBfkWpCquya7IL81gwVCB9NrCNtpysz3vCzGr21ZVJvOqKSopnarCfvIAxxwmf7j4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-white text-sm font-bold flex items-center gap-2">View Case Study <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-3">
+<span class="px-2.5 py-1 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider">UI/UX Design</span>
+<span class="text-slate-400 text-[100px] font-bold uppercase tracking-wider">2023</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Zenith Wellness App</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-4">
+                        User-centric health tracking mobile application interface focused on mindfulness and user retention.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="text-[11px] font-medium text-slate-400">#AppDesign</span>
+<span class="text-[11px] font-medium text-slate-400">#Figma</span>
+</div>
+</div>
+</div>
+</div>
+<!-- View More Pagination -->
+<div class="mt-20 flex flex-col items-center">
+<button class="group flex items-center gap-3 bg-slate-200 dark:bg-slate-800 hover:bg-primary transition-all px-10 py-4 rounded-full font-bold text-slate-900 dark:text-white hover:text-background-dark shadow-xl hover:shadow-primary/30">
+                Load More Projects
+                <span class="material-symbols-outlined transition-transform group-hover:rotate-180">expand_more</span>
+</button>
+<p class="mt-6 text-slate-400 text-sm font-medium">Showing 6 of 42 cases</p>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-100 dark:bg-slate-950 mt-24 py-16 border-t border-slate-200 dark:border-slate-900">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-2">
+<div class="flex items-center gap-2 mb-6">
+<div class="bg-primary p-1 rounded text-background-dark">
+<span class="material-symbols-outlined block text-xl font-bold">wb_sunny</span>
+</div>
+<span class="text-xl font-800 tracking-tight text-slate-900 dark:text-white">CORE<span class="text-primary">WEB</span></span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 max-w-sm leading-relaxed mb-8">
+                    We combine creative design with cutting-edge technology to deliver web solutions that drive growth and engagement. Expert implementation of Kuroco CMS.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-background-dark transition-colors" href="#"><span class="material-symbols-outlined text-lg">public</span></a>
+<a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-background-dark transition-colors" href="#"><span class="material-symbols-outlined text-lg">language</span></a>
+<a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-background-dark transition-colors" href="#"><span class="material-symbols-outlined text-lg">alternate_email</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6">Navigation</h4>
+<ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400 font-medium">
+<li><a class="hover:text-primary" href="#">About Us</a></li>
+<li><a class="hover:text-primary" href="#">Services</a></li>
+<li><a class="hover:text-primary" href="#">Case Studies</a></li>
+<li><a class="hover:text-primary" href="#">Our Process</a></li>
+<li><a class="hover:text-primary" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Contact</h4>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-2">Shibuya-ku, Tokyo 150-0002</p>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-6">hello@coreweb.agency</p>
+<button class="w-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 py-3 rounded-lg font-bold text-sm hover:opacity-90 transition-opacity">
+                    Start a Project
+                </button>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-slate-200 dark:border-slate-900 text-center">
+<p class="text-[10px] text-slate-400 font-bold tracking-widest uppercase">© 2024 COREWEB Production. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
